@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 892" width="1200" height="892" role="img"><title>PicoZed 7030 Rev.C · top view and connector key</title>
+<rect x="0" y="0" width="1200" height="892" rx="0" fill="#f1f5f7"/>
+<text x="38" y="47" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#132e43" text-anchor="start">PicoZed 7030   /   Carrier Rev.C</text>
+<text x="1160" y="46" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#386274" text-anchor="end">TOP VIEW     •     NOT TO SCALE</text>
+<rect x="34" y="78" width="773" height="765" rx="22" fill="#103d42"/>
+<circle cx="59" cy="346" r="10" fill="#86b4b2"/>
+<circle cx="59" cy="346" r="6" fill="#103d42"/>
+<circle cx="59" cy="817" r="10" fill="#86b4b2"/>
+<circle cx="59" cy="817" r="6" fill="#103d42"/>
+<circle cx="784" cy="346" r="10" fill="#86b4b2"/>
+<circle cx="784" cy="346" r="6" fill="#103d42"/>
+<circle cx="784" cy="817" r="10" fill="#86b4b2"/>
+<circle cx="784" cy="817" r="6" fill="#103d42"/>
+<circle cx="73" cy="114" r="15" fill="#fada89"/>
+<circle cx="73" cy="114" r="9" fill="#103d42"/>
+<circle cx="73" cy="114" r="3" fill="#fada89"/>
+<text x="99" y="120" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="start">J12   TX−</text>
+<circle cx="73" cy="160" r="15" fill="#fada89"/>
+<circle cx="73" cy="160" r="9" fill="#103d42"/>
+<circle cx="73" cy="160" r="3" fill="#fada89"/>
+<text x="99" y="166" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="start">J11   TX+</text>
+<circle cx="73" cy="206" r="15" fill="#fada89"/>
+<circle cx="73" cy="206" r="9" fill="#103d42"/>
+<circle cx="73" cy="206" r="3" fill="#fada89"/>
+<text x="99" y="212" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="start">J14   RX−</text>
+<circle cx="73" cy="252" r="15" fill="#fada89"/>
+<circle cx="73" cy="252" r="9" fill="#103d42"/>
+<circle cx="73" cy="252" r="3" fill="#fada89"/>
+<text x="99" y="258" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="start">J13   RX+</text>
+<rect x="214" y="91" width="95" height="38" rx="6" fill="#aed6fa"/>
+<text x="261.5" y="117.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#132e43" text-anchor="middle">J5</text>
+<text x="261.5" y="152" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="middle">Ethernet</text>
+<rect x="322" y="91" width="91" height="38" rx="6" fill="#aed6fa"/>
+<text x="367.5" y="117.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#132e43" text-anchor="middle">J4</text>
+<text x="367.5" y="152" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="middle">USB-B</text>
+<rect x="425" y="91" width="109" height="38" rx="6" fill="#aed6fa"/>
+<text x="479.5" y="117.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#132e43" text-anchor="middle">J6</text>
+<text x="479.5" y="152" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="middle">microSD</text>
+<rect x="607" y="91" width="131" height="38" rx="6" fill="#aed6fa"/>
+<text x="672.5" y="117.0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#132e43" text-anchor="middle">J2</text>
+<text x="672.5" y="152" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="middle">JTAG</text>
+<text x="373" y="185" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#c3dfdd" text-anchor="middle">D3   VBUS</text>
+<text x="495" y="227" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#c3dfdd" text-anchor="middle">U7   SD</text>
+<rect x="544" y="175" width="51" height="64" rx="6" fill="#a9e8d4"/>
+<text x="569.5" y="212.95" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J7</text>
+<rect x="604" y="175" width="51" height="81" rx="6" fill="#a9e8d4"/>
+<text x="629.5" y="221.45" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J8</text>
+<rect x="664" y="175" width="51" height="98" rx="6" fill="#a9e8d4"/>
+<text x="689.5" y="229.95" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J9</text>
+<text x="569" y="296" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#f4fafc" text-anchor="middle">UART</text>
+<circle cx="569" cy="185" r="4" fill="#103d42"/>
+<text x="629" y="296" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#f4fafc" text-anchor="middle">I2C</text>
+<circle cx="629" cy="185" r="4" fill="#103d42"/>
+<text x="689" y="296" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#f4fafc" text-anchor="middle">SPI</text>
+<circle cx="689" cy="185" r="4" fill="#103d42"/>
+<text x="590" y="323" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#c3dfdd" text-anchor="middle">U3</text>
+<text x="645" y="323" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#c3dfdd" text-anchor="middle">U4</text>
+<circle cx="753" cy="195" r="7" fill="#fada89"/>
+<text x="753" y="221" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#f4fafc" text-anchor="middle">D6</text>
+<rect x="726" y="250" width="64" height="32" rx="6" fill="#f4fafc"/>
+<text x="758.0" y="270.9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#132e43" text-anchor="middle">SW1</text>
+<rect x="726" y="294" width="64" height="32" rx="6" fill="#f4fafc"/>
+<text x="758.0" y="314.9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#132e43" text-anchor="middle">SW2</text>
+<text x="120" y="318" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#c3dfdd" text-anchor="middle">Y1   100 MHz</text>
+<rect x="507" y="344" width="267" height="42" rx="6" fill="#aed6fa"/>
+<text x="640.5" y="370.95" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J3    40-pin GPIO</text>
+<circle cx="518" cy="376" r="4" fill="#103d42"/>
+<rect x="421" y="331" width="63" height="63" rx="6" fill="#a9e8d4"/>
+<text x="452.5" y="368.45" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J20</text>
+<circle cx="452" cy="341" r="4" fill="#103d42"/>
+<rect x="421" y="410" width="63" height="37" rx="6" fill="#a9e8d4"/>
+<text x="452.5" y="434.45" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J21</text>
+<text x="381" y="375" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#f4fafc" text-anchor="middle">CAN</text>
+<text x="380" y="397" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#c3dfdd" text-anchor="middle">U17</text>
+<rect x="83" y="350" width="265" height="350" rx="16" fill="#20545b"/>
+<rect x="103" y="369" width="224" height="32" rx="6" fill="#f4fafc"/>
+<text x="215.0" y="390.25" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#132e43" text-anchor="middle">JX3</text>
+<rect x="98" y="450" width="42" height="211" rx="6" fill="#f4fafc"/>
+<text x="119.0" y="560.4" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#132e43" text-anchor="middle">JX2</text>
+<rect x="291" y="450" width="42" height="211" rx="6" fill="#f4fafc"/>
+<text x="312.0" y="560.4" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#132e43" text-anchor="middle">JX1</text>
+<text x="216" y="534" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#f4fafc" text-anchor="middle">PicoZed</text>
+<text x="216" y="565" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#a9e8d4" text-anchor="middle">7030 SOM</text>
+<rect x="391" y="478" width="67" height="208" rx="6" fill="#aed6fa"/>
+<text x="424.5" y="587.95" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">J19</text>
+<circle cx="404" cy="491" r="4" fill="#103d42"/>
+<text x="424" y="712" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#f4fafc" text-anchor="middle">LVDS</text>
+<text x="627" y="455" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#c3dfdd" text-anchor="middle">U14    /    U13</text>
+<text x="627" y="478" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#c3dfdd" text-anchor="middle">1.8 V      3.3 V</text>
+<rect x="667" y="588" width="127" height="66" rx="6" fill="#fada89"/>
+<text x="730.5" y="627.65" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#132e43" text-anchor="middle">J1    5 V</text>
+<text x="731" y="571" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#fada89" text-anchor="middle">CENTER  +</text>
+<circle cx="692" cy="675" r="6" fill="#fada89"/>
+<text x="692" y="700" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#f4fafc" text-anchor="middle">D2</text>
+<circle cx="730" cy="675" r="6" fill="#fada89"/>
+<text x="730" y="700" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#f4fafc" text-anchor="middle">D4</text>
+<circle cx="768" cy="675" r="6" fill="#fada89"/>
+<text x="768" y="700" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#f4fafc" text-anchor="middle">D5</text>
+<rect x="349" y="773" width="99" height="54" rx="6" fill="#aed6fa"/>
+<text x="398.5" y="805.6" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#132e43" text-anchor="middle">J15  JA</text>
+<circle cx="438" cy="783" r="4" fill="#103d42"/>
+<rect x="456" y="773" width="99" height="54" rx="6" fill="#aed6fa"/>
+<text x="505.5" y="805.6" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#132e43" text-anchor="middle">J16  JB</text>
+<circle cx="545" cy="783" r="4" fill="#103d42"/>
+<rect x="563" y="773" width="99" height="54" rx="6" fill="#aed6fa"/>
+<text x="612.5" y="805.6" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#132e43" text-anchor="middle">J17  JC</text>
+<circle cx="652" cy="783" r="4" fill="#103d42"/>
+<rect x="670" y="773" width="99" height="54" rx="6" fill="#aed6fa"/>
+<text x="719.5" y="805.6" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#132e43" text-anchor="middle">J18  JD</text>
+<circle cx="759" cy="783" r="4" fill="#103d42"/>
+<text x="553" y="757" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#f4fafc" text-anchor="middle">Pmod   /   3.3 V</text>
+<rect x="832" y="78" width="334" height="765" rx="16" fill="white"/>
+<text x="856" y="114" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#007365" text-anchor="start">01    HEADER PINS   /   1 → n</text>
+<text x="856" y="145" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">J7     GND · TX · RX</text>
+<text x="856" y="172" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">J8     3V3 · SCL · SDA · GND</text>
+<text x="856" y="199" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">J9     3V3 · SCLK · MOSI · MISO</text>
+<text x="856" y="226" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">         CS0 · GND</text>
+<text x="856" y="253" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">J20   CAN H · CAN L · GND</text>
+<text x="856" y="280" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">J21   120 Ω termination</text>
+<text x="856" y="329" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#007365" text-anchor="start">02    LOOPBACK</text>
+<text x="856" y="360" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">UART    J7   2 ↔ 3</text>
+<text x="856" y="387" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">SPI        J9   3 ↔ 4</text>
+<text x="856" y="414" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">GTX +   J11 ↔ J13</text>
+<text x="856" y="441" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">GTX −   J12 ↔ J14</text>
+<text x="856" y="485" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#007365" text-anchor="start">03    INDICATORS</text>
+<text x="856" y="516" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">D2   5 V          D3   USB VBUS</text>
+<text x="856" y="543" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">D4   3.3 V       D5   PL DONE</text>
+<text x="856" y="570" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">D6   User LED / test result</text>
+<text x="856" y="597" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">SW1   System reset</text>
+<text x="856" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">SW2   Power-on reset</text>
+<text x="856" y="671" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#007365" text-anchor="start">04    COMPONENTS</text>
+<text x="856" y="702" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">U3     UART level shifter</text>
+<text x="856" y="729" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">U4     I2C level shifter</text>
+<text x="856" y="756" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">U17   CAN transceiver</text>
+<text x="856" y="783" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500" fill="#17374c" text-anchor="start">Y1     GTX reference clock</text>
+<circle cx="858" cy="817" r="5" fill="#103d42"/>
+<text x="875" y="823" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#103d42" text-anchor="start">Pin 1 on marked headers</text>
+<text x="38" y="874" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#3d6676" text-anchor="start">maduinos    /    PicoZed Carrier Resources</text>
+<text x="1160" y="874" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#3d6676" text-anchor="end">Rev.C     •     5 V DC ONLY</text>
+</svg>

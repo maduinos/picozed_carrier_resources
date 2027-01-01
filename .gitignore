@@ -1,0 +1,30 @@
+# Local environments and customer measurements
+.venv/
+__pycache__/
+*.pyc
+PZ*.TXT
+*.log
+*.jou
+*.env
+*.key
+*.pem
+# Source design, manufacturing and generated build artifacts
+*.kicad_*
+*.pretty/
+*.sch
+*.brd
+*.pcb
+*.gbr
+*.gbrjob
+*.drl
+*.zip
+*.net
+*.step
+*.stp
+*.bin
+*.BIN
+*.bit
+*.elf
+*.xsa
+*.dcp
+.Xil/

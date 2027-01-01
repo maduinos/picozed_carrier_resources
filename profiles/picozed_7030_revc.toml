@@ -1,0 +1,56 @@
+# Rev.C starter profile. Scalar LED, SPI master and CAN controller logic only.
+schema_version = 1
+[board]
+id = "picozed_7030_revc"
+name = "maduinos PicoZed 7030 Carrier Rev.C (LED, SPI, CAN)"
+family = "zynq7000"
+device_part = "xc7z030sbg485-1"
+revision = "C"
+
+[capabilities]
+bringup = false
+flash_qspi = false
+
+[[physical.io]]
+name = "user_led0"
+pin = "AA19"
+direction = "out"
+iostandard = "LVCMOS33"
+
+[[physical.io]]
+name = "spi0_sclk"
+pin = "AB21"
+direction = "out"
+iostandard = "LVCMOS33"
+
+[[physical.io]]
+name = "spi0_mosi"
+pin = "AB22"
+direction = "out"
+iostandard = "LVCMOS33"
+
+[[physical.io]]
+name = "spi0_miso"
+pin = "AB18"
+direction = "in"
+iostandard = "LVCMOS33"
+pulltype = "PULLUP"
+
+[[physical.io]]
+name = "spi0_ss"
+pin = "AB19"
+direction = "out"
+iostandard = "LVCMOS33"
+pulltype = "PULLUP"
+
+[[physical.io]]
+name = "can0_tx"
+pin = "T16"
+direction = "out"
+iostandard = "LVCMOS33"
+
+[[physical.io]]
+name = "can0_rx"
+pin = "AA20"
+direction = "in"
+iostandard = "LVCMOS33"
