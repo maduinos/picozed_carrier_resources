@@ -9,6 +9,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:10px 12px
 @media print{nav{display:none}article{break-before:page;margin:0;padding:10px}h2{break-after:avoid}tr,pre{break-inside:avoid}img{max-width:380px}body,td,th{font-size:11pt}pre{color:#162e3d;white-space:pre-wrap}}
 </style><nav><div><strong>maduinos　/　Rev.C</strong><a href="#README">제품 소개</a><a href="#start">첫 부팅</a><a href="#hardware">사양과 핀맵</a><a href="#labs">배선 실습</a><a href="#results">검사 결과</a><a href="#agent">대화 예시</a><a href="assets/picozed-carrier-revc.pdf">회로도 ↗</a></div></nav><article id="README"><h1>PicoZed 7030 캐리어 보드 Rev.C</h1>
 <p><strong>maduinos 한국어 자료실</strong>　·　PicoZed 7030 Industrial Rev.E　·　Carrier Rev.C v16</p>
+<p><a href="assets/board-front.png"><img src="assets/board-front.png" alt="PicoZed 7030 SOM을 장착한 Rev.C 앞면과 주요 커넥터 위치" /></a></p>
+<p><a href="assets/board-front.png">앞면 확대</a> · <a href="assets/board-back.png">뒷면 확대</a> · <a href="#hardware">핀맵과 연결 방향</a></p>
 <h2>Codex · Claude Code · AGY로 시작하기</h2>
 <p>평소 사용하는 에이전트에 아래 한 문장을 보내면 됩니다.</p>
 <blockquote>
@@ -195,6 +197,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:10px 12px
 </table></div>
 <p><strong>J1에는 5 V만 입력하세요.</strong> 전원 어댑터 정격은 확장 단자에서 사용 가능한 전류와 다릅니다. USB-B는 데이터 연결용입니다. 다른 SOM 모델이나 캐리어 리비전에 이 문서의 전압과 핀 번호를 그대로 적용하지 마세요.</p>
 <h2>기판에서 찾기</h2>
+<p><a href="assets/board-front.png">앞면 커넥터 사진</a>과 아래 뒷면 사진은 모두 Pmod 포트가 아래쪽을 향합니다. 뒷면에서는 좌우가 바뀌어 왼쪽부터 SPI(J9), I²C(J8), UART(J7) 순으로 보입니다.</p>
+<p><a href="assets/board-back.png"><img src="assets/board-back.png" alt="Rev.C 뒷면의 커넥터 납땜 위치와 MADUINOS 로고" /></a></p>
 <p><a href="assets/board.svg">상면 안내도</a>에서 Pmod 네 개를 아래쪽에 두고 봅니다. 위쪽 왼편부터 SMA, RJ45, USB-B, microSD가 있고, 우측 상단 JTAG 아래에 J7·J8·J9가 나란히 있습니다. 중앙의 J20 옆에 CAN 종단용 J21이 있습니다. 전원은 오른쪽 아래 J1입니다.</p>
 <div class="scroll"><table>
 <thead>

@@ -20,6 +20,10 @@
 
 ## 기판에서 찾기
 
+[앞면 커넥터 사진](assets/board-front.png)과 아래 뒷면 사진은 모두 Pmod 포트가 아래쪽을 향합니다. 뒷면에서는 좌우가 바뀌어 왼쪽부터 SPI(J9), I²C(J8), UART(J7) 순으로 보입니다.
+
+[![Rev.C 뒷면의 커넥터 납땜 위치와 MADUINOS 로고](assets/board-back.png)](assets/board-back.png)
+
 [상면 안내도](assets/board.svg)에서 Pmod 네 개를 아래쪽에 두고 봅니다. 위쪽 왼편부터 SMA, RJ45, USB-B, microSD가 있고, 우측 상단 JTAG 아래에 J7·J8·J9가 나란히 있습니다. 중앙의 J20 옆에 CAN 종단용 J21이 있습니다. 전원은 오른쪽 아래 J1입니다.
 
 | 커넥터 | 1번 | 2번 | 3번 | 4번 | 5번 | 6번 |

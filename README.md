@@ -2,6 +2,10 @@
 
 **maduinos 한국어 자료실**　·　PicoZed 7030 Industrial Rev.E　·　Carrier Rev.C v16
 
+[![PicoZed 7030 SOM을 장착한 Rev.C 앞면과 주요 커넥터 위치](assets/board-front.png)](assets/board-front.png)
+
+[앞면 확대](assets/board-front.png) · [뒷면 확대](assets/board-back.png) · [핀맵과 연결 방향](hardware.md)
+
 ## Codex · Claude Code · AGY로 시작하기
 
 평소 사용하는 에이전트에 아래 한 문장을 보내면 됩니다.
